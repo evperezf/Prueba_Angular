@@ -1,0 +1,33 @@
+<div class="layout">
+  
+  <div class="topbar">
+    <app-search-bar (search)="store.setFilter($event)"></app-search-bar>
+  </div>
+
+  <div class="main">
+    <div class="content">
+      <app-header class="card"></app-header>
+
+      <div class="card">
+        <app-chart></app-chart>
+      </div>
+
+      <div class="card">
+        <app-tab (indexChange)="store.loadIndex($event)"></app-tab>
+      </div>
+
+      <div class="card">
+        <app-instrument-list></app-instrument-list>
+      </div>
+    </div>
+
+ 
+    <aside class="sidebar">
+      <div class="card sticky">
+        <app-summary></app-summary>
+      </div>
+
+    
+    </aside>
+  </div>
+</div>

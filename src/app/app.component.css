@@ -1,0 +1,17 @@
+.layout{
+  display:grid;
+  grid-template-columns: 1fr;   
+  padding: 1rem;
+}
+
+@media (min-width: 900px){
+  .layout{
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+.main{ display: grid; gap: 1rem; }
+.side{ display: grid; gap: 1rem; }
+
+
+.sticky-box{ position: sticky; top: 1rem; }
