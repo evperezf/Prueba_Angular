@@ -3,6 +3,7 @@ export interface IndexInfo {
   shortName: string;       
   countryName: string;
   codeInstrument: string;  
+  
 }
 
 export interface Constituent {

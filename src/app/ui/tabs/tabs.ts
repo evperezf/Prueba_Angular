@@ -30,4 +30,5 @@ export class TabComponent {
     this.active = key;
     this.indexChange.emit(key);
   }
+  
 }
